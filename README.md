@@ -1,4 +1,5 @@
 ## NOTE : PLEASE do not involve me in the drama at spawn. I hardly know anybody here, I am aware of the situations at hand, I do not need it brought up to me
+also yes i am friends with a darkshipper but i do not darkship myself. i just dont mind as long as they don't force it on me :) i do encourage help though .. mentioning this because i got a message about pawlickk on my straw okey!!
 
 <img width="2048" alt="glistenithingl" src="https://github.com/user-attachments/assets/ac38d994-b995-4616-98e9-99eb6410edbe" />
 󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠󠀠⠀⠀⠀⠀⠀
